@@ -167,6 +167,11 @@
       "sha256": "f274c263c98cb042950493e3fa8aec20bc08b202bfc8ad7af9b3624f53455707"
     },
     {
+      "path": "curation/evisynth_bench_100_candidate_reviews.csv",
+      "bytes": 38290,
+      "sha256": "1903d14bd30a10fabf22cda026d21d29598414f876ac6103e97dbfd0a41c183f"
+    },
+    {
       "path": "evaluate.py",
       "bytes": 4745,
       "sha256": "196d0fb0f9109ff0d16022bdab5a4f3aed3ca43917f5dd745002a212bc7038fe"
@@ -1088,8 +1093,8 @@
     },
     {
       "path": "scripts/build_release.py",
-      "bytes": 3347,
-      "sha256": "6bf051b29b445f4ce151acd77572ecdaeef549b5568a1707f36ae76121c54198"
+      "bytes": 3365,
+      "sha256": "6bb0856b6c352359388e68c12fdcce158b797b8fe89fc4e9ce5ff4cf402a17d3"
     },
     {
       "path": "scripts/check_repository.py",

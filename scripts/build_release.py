@@ -11,10 +11,10 @@ sys.path.insert(0,str(ROOT))
 from scripts.check_repository import findings
 from scripts.validate_release import check
 
-DIRECTORIES={'.github','cases','tracks','references','evaluation','schemas','scripts','tests'}
+DIRECTORIES={'.github','cases','curation','tracks','references','evaluation','schemas','scripts','tests'}
 ROOT_FILES={'.gitignore','.gitattributes','README.md','TASK.md','DATA_FORMAT.md','OUTPUT_CONTRACT.md',
             'LICENSE','LICENSE-DATA','.env.example','manifest.json','VALIDATION.json','evaluate.py','evaluate_t2.py','evaluate_t3.py'}
-EXTENSIONS={'.py','.json','.md','.yml','.yaml'}
+EXTENSIONS={'.py','.json','.md','.yml','.yaml','.csv'}
 
 
 def source_files():
